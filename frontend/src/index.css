@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #2d36e2,
+    #e40964
+  );
+
+  font-family: Poppins, Arial, sans-serif;
+}
