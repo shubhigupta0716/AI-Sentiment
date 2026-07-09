@@ -1,10 +1,15 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from ollama import chat
+from transformers import pipeline
 
-app = FastAPI()
+app = FastAPI(
+    title="Shubhi's AI Studio",
+    description="AI Sentiment Analysis API",
+    version="1.0"
+)
 
+# Allow React frontend to connect
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173"],
@@ -13,26 +18,27 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-class Prompt(BaseModel):
+# Load AI model
+classifier = pipeline("sentiment-analysis")
+
+
+class Review(BaseModel):
     text: str
+
 
 @app.get("/")
 def home():
-    return {"message": "Welcome to AI Assistant"}
+    return {
+        "message": "Welcome to Shubhi's AI Studio"
+    }
+
 
 @app.post("/predict")
-def predict(prompt: Prompt):
+def predict(review: Review):
 
-    response = chat(
-        model="llama3.2:latest",
-        messages=[
-            {
-                "role": "user",
-                "content": prompt.text
-            }
-        ]
-    )
+    result = classifier(review.text)
 
     return {
-        "response": response.message.content
+        "prediction": result[0]["label"],
+        "confidence": result[0]["score"]
     }
