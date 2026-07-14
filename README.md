@@ -140,3 +140,48 @@ Week 2
 
 Week 3
 - Analytics Dashboard
+
+## Technology Stack
+
+### Frontend
+- React
+- Streamlit
+
+### Backend
+- FastAPI
+
+### AI
+- Hugging Face Transformers
+
+### Validation
+- Pydantic
+
+### Development
+- VS Code
+- Git
+- GitHub
+
+## System Architecture
+
+The following diagram illustrates the interaction between the frontend, backend, AI model, and planned extensions.
+
+![Architecture](docs/architecture.drawio.drawio.png)
+
+
+## Sprint Plan
+
+### Sprint 1
+- Sentiment History
+- Store previous analyses
+- History table
+
+### Sprint 2
+- Export Results
+- CSV Export
+- TXT Export
+
+### Sprint 3
+- Analytics Dashboard
+- Charts
+- Summary Statistics
+- Final UI Polish

@@ -25,6 +25,10 @@ classifier = pipeline("sentiment-analysis")
 class Review(BaseModel):
     text: str
 
+class PredictionResponse(BaseModel):
+    prediction: str
+    confidence: float
+
 
 @app.get("/")
 def home():
@@ -33,7 +37,7 @@ def home():
     }
 
 
-@app.post("/predict")
+@app.post("/predict", response_model=PredictionResponse)
 def predict(review: Review):
 
     result = classifier(review.text)
