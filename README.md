@@ -75,6 +75,7 @@ Frontend runs on
 http://localhost:8501
 
 
+
 ## Technologies Used
 
 - Python
@@ -82,3 +83,60 @@ http://localhost:8501
 - Streamlit
 - Hugging Face Transformers
 - Requests
+
+# Project Charter
+
+## Project Name
+
+Shubhi's AI 
+
+## Current Baseline
+
+The application currently allows users to:
+
+- Enter text for sentiment analysis.
+- Send requests to a FastAPI backend.
+- Use a Hugging Face Transformer model for prediction.
+- Display the predicted sentiment and confidence score.
+- Interact with the application through a Streamlit interface.
+
+
+## Proposed Enhancements
+
+### 1. Sentiment History
+
+- Save every sentiment analysis performed by the user.
+- Display previous analyses in a structured history table.
+- Include input text, prediction, confidence score, and timestamp.
+
+
+### 2. Export Results
+
+- Allow users to export their sentiment history.
+- Support CSV and TXT formats.
+- Make reports easy to save and share.
+
+
+### 3. Sentiment Analytics Dashboard
+
+- Display total analyses performed.
+- Show positive vs negative distribution.
+- Display average confidence score.
+- Visualize the results using charts.
+
+
+## Project Goal
+
+Transform the current AI sentiment analyzer into a professional dashboard capable of storing, visualizing, and exporting AI-generated insights.
+
+
+## Timeline
+
+Week 1
+- Sentiment History
+
+Week 2
+- Export Functionality
+
+Week 3
+- Analytics Dashboard
