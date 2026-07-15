@@ -2,6 +2,9 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from transformers import pipeline
+import json
+import os
+from datetime import datetime
 
 app = FastAPI(
     title="Shubhi's AI Studio",
@@ -20,6 +23,29 @@ app.add_middleware(
 
 # Load AI model
 classifier = pipeline("sentiment-analysis")
+classifier = pipeline("sentiment-analysis")
+
+# ---------- History File ----------
+
+HISTORY_FILE = "history.json"
+
+def load_history():
+
+    if not os.path.exists(HISTORY_FILE):
+        return []
+
+    with open(HISTORY_FILE, "r") as file:
+        return json.load(file)
+
+def save_history(history):
+
+    with open(HISTORY_FILE, "w") as file:
+        json.dump(history, file, indent=4)
+
+# ---------- Request Model ----------
+
+class Review(BaseModel):
+    text: str
 
 
 class Review(BaseModel):
@@ -41,8 +67,23 @@ def home():
 def predict(review: Review):
 
     result = classifier(review.text)
+    history = load_history()
+
+    history.append(
+    {
+        "text": review.text,
+        "prediction": result[0]["label"],
+        "confidence": result[0]["score"],
+        "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    }
+)
+
+    save_history(history)
 
     return {
         "prediction": result[0]["label"],
         "confidence": result[0]["score"]
     }
+@app.get("/history")
+def get_history():
+    return load_history()

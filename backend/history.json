@@ -1,0 +1,26 @@
+[
+    {
+        "text": "I love pizza",
+        "prediction": "POSITIVE",
+        "confidence": 0.9997534155845642,
+        "timestamp": "2026-07-15 19:53:21"
+    },
+    {
+        "text": "This movie was terrible",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996950626373291,
+        "timestamp": "2026-07-15 19:53:40"
+    },
+    {
+        "text": "The weather is amazing",
+        "prediction": "POSITIVE",
+        "confidence": 0.999884843826294,
+        "timestamp": "2026-07-15 19:53:59"
+    },
+    {
+        "text": "I love pizza",
+        "prediction": "POSITIVE",
+        "confidence": 0.9997534155845642,
+        "timestamp": "2026-07-15 19:55:43"
+    }
+]
