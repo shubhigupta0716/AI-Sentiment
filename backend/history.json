@@ -22,5 +22,53 @@
         "prediction": "POSITIVE",
         "confidence": 0.9997534155845642,
         "timestamp": "2026-07-15 19:55:43"
+    },
+    {
+        "text": "I absolutely loved this movie. It was amazing.",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998830556869507,
+        "timestamp": "2026-07-16 15:15:12"
+    },
+    {
+        "text": "This is the worst product I have ever purchased.",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9997838139533997,
+        "timestamp": "2026-07-16 15:15:27"
+    },
+    {
+        "text": "I watched this movie with my friends. The cinematography was beautiful, the acting was fantastic, and the soundtrack was unforgettable. I would definitely recommend it to everyone.",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998817443847656,
+        "timestamp": "2026-07-16 15:15:38"
+    },
+    {
+        "text": "The movie I watched today was neither good and neither bad",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9988691210746765,
+        "timestamp": "2026-07-16 15:17:11"
+    },
+    {
+        "text": "The movie I watched today was okayish",
+        "prediction": "POSITIVE",
+        "confidence": 0.9992660880088806,
+        "timestamp": "2026-07-16 15:17:21"
+    },
+    {
+        "text": "I think I am shy",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9969274401664734,
+        "timestamp": "2026-07-16 15:17:32"
+    },
+    {
+        "text": "I am shy",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9933081865310669,
+        "timestamp": "2026-07-16 15:17:39"
+    },
+    {
+        "text": "hello hi",
+        "prediction": "POSITIVE",
+        "confidence": 0.9990910291671753,
+        "timestamp": "2026-07-16 15:19:11"
     }
 ]

@@ -185,3 +185,9 @@ The following diagram illustrates the interaction between the frontend, backend,
 - Charts
 - Summary Statistics
 - Final UI Polish
+
+## Future AI Improvements
+
+Currently, the application uses a pre-trained Hugging Face sentiment analysis model.
+
+In future versions, a custom sentiment analysis model could be fine-tuned using Kaggle GPUs and integrated into the FastAPI backend to improve domain-specific accuracy.

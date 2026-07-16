@@ -20,9 +20,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
+# Load the Hugging Face sentiment analysis model once when the server starts
 # Load AI model
-classifier = pipeline("sentiment-analysis")
 classifier = pipeline("sentiment-analysis")
 
 # ---------- History File ----------
@@ -47,10 +46,6 @@ def save_history(history):
 class Review(BaseModel):
     text: str
 
-
-class Review(BaseModel):
-    text: str
-
 class PredictionResponse(BaseModel):
     prediction: str
     confidence: float
@@ -62,21 +57,29 @@ def home():
         "message": "Welcome to Shubhi's AI Studio"
     }
 
-
+# Perform sentiment prediction using the Hugging Face model
 @app.post("/predict", response_model=PredictionResponse)
 def predict(review: Review):
 
+    # Handle empty input
+    if review.text.strip() == "":
+        return {
+            "prediction": "INVALID INPUT",
+            "confidence": 0.0
+        }
+
     result = classifier(review.text)
+
     history = load_history()
 
     history.append(
-    {
-        "text": review.text,
-        "prediction": result[0]["label"],
-        "confidence": result[0]["score"],
-        "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    }
-)
+        {
+            "text": review.text,
+            "prediction": result[0]["label"],
+            "confidence": result[0]["score"],
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        }
+    )
 
     save_history(history)
 

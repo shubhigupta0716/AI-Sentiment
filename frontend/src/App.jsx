@@ -1,12 +1,13 @@
 import { useState } from "react";
 import axios from "axios";
-
 function App() {
   const [text, setText] = useState("");
   const [prediction, setPrediction] = useState("");
   const [confidence, setConfidence] = useState("");
+  const [loading, setLoading] = useState(false);
 
   const analyze = async () => {
+    setLoading(true);
     try {
       const response = await axios.post(
         "http://127.0.0.1:8000/predict",
@@ -17,8 +18,10 @@ function App() {
 
       setPrediction(response.data.prediction);
       setConfidence((response.data.confidence * 100).toFixed(2));
+      setLoading(false);
     } catch (error) {
       console.log(error);
+      setLoading(false);
       alert("Backend connection failed");
     }
   };
@@ -77,20 +80,26 @@ function App() {
 
       <button
         onClick={analyze}
+        disabled={loading}
         style={{
           marginTop: "25px",
           padding: "15px 40px",
           fontSize: "18px",
           border: "none",
           borderRadius: "30px",
-          background: "#6C63FF",
-          color: "white",
-          cursor: "pointer",
+          background: loading ? "#999" : "#6C63FF",
+          color: "pink",
+          cursor: loading ? "not-allowed" : "pointer",
           fontWeight: "bold",
         }}
       >
         Analyze Sentiment
       </button>
+      {loading && (
+        <h3 style={{ marginTop: "20px", color: "#6C63FF" }}>
+          ⏳ Analyzing...
+        </h3>
+      )}
 
       {prediction && (
         <div
