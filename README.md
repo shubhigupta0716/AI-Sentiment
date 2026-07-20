@@ -218,3 +218,43 @@ The application currently includes:
 - Optimize performance
 - Deploy the application
 - Final documentation and testing
+
+# Product Feature Matrix
+
+| Feature | Current Prototype | Production MVP |
+|----------|-------------------|----------------|
+| Sentiment Analysis | yes        | yes                 |
+| Hugging Face Model | yes        | yes                 |
+| History            | JSON File  | Database            |
+| Authentication     | no         | Login + Signup      |
+| Dashboard          | Basic      | Analytics Dashboard |
+| Charts             | no         | Pie + Line Charts   |
+| Export             | no         | CSV / PDF           |
+| User Profiles      | no         | yes                 |
+| Search             | no         | yes                 |
+| Dark Mode          | no         | yes                 |
+| Multiple AI Models | no         | yes                 |
+| Cloud Deployment   | no         | yes                 |
+
+# Future MVP
+
+Phase 1
+
+- Sentiment Analysis
+- History
+- Streamlit
+- React
+
+Phase 2
+
+- Login
+- Dashboard
+- Charts
+- CSV Export
+
+Phase 3
+
+- Database
+- Multiple AI Models
+- User Profiles
+- Deployment
