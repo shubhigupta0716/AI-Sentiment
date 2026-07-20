@@ -70,5 +70,107 @@
         "prediction": "POSITIVE",
         "confidence": 0.9990910291671753,
         "timestamp": "2026-07-16 15:19:11"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:24:47"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:24:54"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:07"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:08"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:09"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:09"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:10"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:10"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:11"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:11"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:12"
+    },
+    {
+        "text": "this was a good movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998570680618286,
+        "timestamp": "2026-07-16 15:25:17"
+    },
+    {
+        "text": "this was a good movie, and also there were a lot of people there in the movie theatre",
+        "prediction": "POSITIVE",
+        "confidence": 0.9997950196266174,
+        "timestamp": "2026-07-16 15:25:59"
+    },
+    {
+        "text": "this was a good movie, and also there were a lot of people there in the movie theatre",
+        "prediction": "POSITIVE",
+        "confidence": 0.9997950196266174,
+        "timestamp": "2026-07-16 15:25:59"
+    },
+    {
+        "text": "this was a good movie, and also there were a lot of people there in the movie theatre",
+        "prediction": "POSITIVE",
+        "confidence": 0.9997950196266174,
+        "timestamp": "2026-07-16 15:26:01"
+    },
+    {
+        "text": "this movie was fantastic",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998786449432373,
+        "timestamp": "2026-07-16 20:35:43"
+    },
+    {
+        "text": "this product is terrible",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9997355341911316,
+        "timestamp": "2026-07-16 20:36:05"
     }
 ]

@@ -191,3 +191,30 @@ The following diagram illustrates the interaction between the frontend, backend,
 Currently, the application uses a pre-trained Hugging Face sentiment analysis model.
 
 In future versions, a custom sentiment analysis model could be fine-tuned using Kaggle GPUs and integrated into the FastAPI backend to improve domain-specific accuracy.
+
+## Project Charter
+
+### Current Status (Sprint 1 Complete)
+
+The application currently includes:
+
+- React frontend
+- FastAPI backend
+- Hugging Face sentiment analysis model
+- JSON history storage
+- Loading indicator
+- Input validation
+- Interactive API documentation using Swagger
+
+### Sprint 2 Goals
+
+- Display sentiment history inside the React dashboard
+- Export sentiment history as CSV
+- Add visual analytics dashboard (charts and statistics)
+
+### Sprint 3 Goals
+
+- Improve UI/UX
+- Optimize performance
+- Deploy the application
+- Final documentation and testing
