@@ -5,16 +5,29 @@ function App() {
   const [prediction, setPrediction] = useState("");
   const [confidence, setConfidence] = useState("");
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+ 
 
   const analyze = async () => {
     setLoading(true);
+    setError("");
+    if(text.trim()===""){
+
+      setError("Please enter some text.");
+      
+      setLoading(false);
+      
+      return;
+      
+      }
     try {
       const response = await axios.post(
         "http://127.0.0.1:8000/predict",
+        {text:text},
         {
-          text: text,
+        timeout:10000
         }
-      );
+        );
 
       setPrediction(response.data.prediction);
       setConfidence((response.data.confidence * 100).toFixed(2));
@@ -22,8 +35,10 @@ function App() {
     } catch (error) {
       console.log(error);
       setLoading(false);
-      alert("Backend connection failed");
-    }
+      setError("Unable to reach the backend. Please try again.");
+    }finally {
+      setLoading(false);
+  }
   };
 
   return (
@@ -93,14 +108,50 @@ function App() {
           fontWeight: "bold",
         }}
       >
-        Analyze Sentiment
+        {loading ? "Analyzing..." : "Analyze Sentiment"}
       </button>
       {loading && (
         <h3 style={{ marginTop: "20px", color: "#6C63FF" }}>
           ⏳ Analyzing...
         </h3>
       )}
+      {error && (
 
+<div
+style={{
+background:"#ffe6e6",
+padding:"20px",
+marginTop:"25px",
+borderRadius:"15px",
+color:"#b00020"
+}}
+>
+
+<h3>⚠️ Error</h3>
+
+<p>{error}</p>
+<button
+onClick={analyze}
+style={{
+marginTop:"15px"
+}}
+>
+
+Retry
+
+</button><button
+onClick={analyze}
+style={{
+marginTop:"15px"
+}}
+>
+
+Retry
+
+</button>
+</div>
+
+)}
       {prediction && (
         <div
           style={{
