@@ -214,5 +214,17 @@
         "prediction": "POSITIVE",
         "confidence": 0.9998766183853149,
         "timestamp": "2026-07-28 11:03:12"
+    },
+    {
+        "text": "hi i'm good",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998359680175781,
+        "timestamp": "2026-07-28 15:34:46"
+    },
+    {
+        "text": "hi i'm bad",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9995630383491516,
+        "timestamp": "2026-07-28 15:34:53"
     }
 ]
