@@ -172,5 +172,47 @@
         "prediction": "NEGATIVE",
         "confidence": 0.9997355341911316,
         "timestamp": "2026-07-16 20:36:05"
+    },
+    {
+        "text": "hi I'm good",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998359680175781,
+        "timestamp": "2026-07-28 10:45:13"
+    },
+    {
+        "text": "hi I'm bad",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9995630383491516,
+        "timestamp": "2026-07-28 10:45:21"
+    },
+    {
+        "text": "hi I'm okay",
+        "prediction": "POSITIVE",
+        "confidence": 0.999783456325531,
+        "timestamp": "2026-07-28 10:45:31"
+    },
+    {
+        "text": "hi how are you",
+        "prediction": "POSITIVE",
+        "confidence": 0.9987339377403259,
+        "timestamp": "2026-07-28 10:45:56"
+    },
+    {
+        "text": "hi how are you",
+        "prediction": "POSITIVE",
+        "confidence": 0.9987339377403259,
+        "timestamp": "2026-07-28 10:46:22"
+    },
+    {
+        "text": "hi how are you",
+        "prediction": "POSITIVE",
+        "confidence": 0.9987339377403259,
+        "timestamp": "2026-07-28 10:59:02"
+    },
+    {
+        "text": "I love this movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998766183853149,
+        "timestamp": "2026-07-28 11:03:12"
     }
 ]

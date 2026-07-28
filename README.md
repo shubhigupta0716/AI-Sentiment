@@ -268,3 +268,14 @@ The application includes:
 - Backend timeout handling
 - Retry button
 - Friendly error messages
+
+## Automated Validation
+
+The project uses:
+
+- Pydantic response models
+- pytest API tests
+- GitHub Actions CI
+- ESLint
+
+This ensures that API contract violations are detected before merging changes.
