@@ -1,14 +1,50 @@
-# Shubhi's AI
+# AI Sentiment Analyzer
 
-A sentiment analysis web application built using FastAPI, Hugging Face Transformers, and Streamlit.
+An AI-powered sentiment analysis web application built using React, FastAPI, Hugging Face Transformers, and Streamlit.
+
+## Project Summary
+
+This project predicts the sentiment of user-entered text using a Hugging Face transformer model. The application features a React frontend, a FastAPI backend, a Streamlit interface, prediction history, and a scalable architecture roadmap for future enterprise deployment.
 
 ## Features
 
-- AI-powered sentiment analysis
+- AI-powered sentiment prediction
+- React dashboard
 - FastAPI backend
-- Streamlit frontend
-- Real-time prediction
-- Confidence score
+- Streamlit interface
+- Prediction history
+- JSON-based storage
+- Error handling
+- Loading indicators
+- Environment variable support
+
+## Quick Start
+
+### Backend
+
+cd backend
+
+python -m venv venv
+
+source venv/bin/activate
+
+pip install -r requirements.txt
+
+uvicorn app:app --reload
+
+### Frontend
+
+cd frontend
+
+npm install
+
+npm run dev
+
+### Streamlit
+
+cd backend
+
+streamlit run ui.py
 
 ## Project Structure
 
@@ -76,13 +112,27 @@ http://localhost:8501
 
 
 
-## Technologies Used
+## Tech Stack
 
-- Python
+Frontend
+- React
+- Axios
+- Vite
+
+Backend
 - FastAPI
-- Streamlit
-- Hugging Face Transformers
-- Requests
+- Pydantic
+- Transformers
+- PyTorch
+
+AI
+- Hugging Face
+- DistilBERT
+
+Other
+- Git
+- GitHub
+- Streamlitx
 
 # Project Charter
 
@@ -279,3 +329,13 @@ The project uses:
 - ESLint
 
 This ensures that API contract violations are detected before merging changes.
+
+## Environment Variables
+
+Create a `.env` file inside the `frontend` folder:
+
+```text
+VITE_API_URL=http://127.0.0.1:8000
+```
+
+The frontend uses this variable to connect to the FastAPI backend.
