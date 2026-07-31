@@ -9,36 +9,31 @@ function App() {
  
 
   const analyze = async () => {
+    if (text.trim() === "") {
+      setError("Please enter some text.");
+      return;
+    }
+  
     setLoading(true);
     setError("");
-    if(text.trim()===""){
-
-      setError("Please enter some text.");
-      
-      setLoading(false);
-      
-      return;
-      
-      }
+  
     try {
       const response = await axios.post(
         `${import.meta.env.VITE_API_URL}/predict`,
-        {text:text},
+        { text: text },
         {
-        timeout:10000
+          timeout: 10000,
         }
-        );
-
+      );
+  
       setPrediction(response.data.prediction);
       setConfidence((response.data.confidence * 100).toFixed(2));
-      setLoading(false);
     } catch (error) {
       console.log(error);
-      setLoading(false);
       setError("Unable to reach the backend. Please try again.");
-    }finally {
+    } finally {
       setLoading(false);
-  }
+    }
   };
 
   return (

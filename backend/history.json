@@ -226,5 +226,95 @@
         "prediction": "NEGATIVE",
         "confidence": 0.9995630383491516,
         "timestamp": "2026-07-28 15:34:53"
+    },
+    {
+        "text": "I loved this movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998757839202881,
+        "timestamp": "2026-07-31 15:06:35"
+    },
+    {
+        "text": "I loved this movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998757839202881,
+        "timestamp": "2026-07-31 15:06:37"
+    },
+    {
+        "text": "I loved this movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998757839202881,
+        "timestamp": "2026-07-31 15:06:37"
+    },
+    {
+        "text": "I loved this movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998757839202881,
+        "timestamp": "2026-07-31 15:06:38"
+    },
+    {
+        "text": "I love this movie",
+        "prediction": "POSITIVE",
+        "confidence": 0.9998766183853149,
+        "timestamp": "2026-07-31 15:06:56"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:20"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:22"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:23"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:23"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:24"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:25"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:25"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:26"
+    },
+    {
+        "text": "I hate this movie\n",
+        "prediction": "NEGATIVE",
+        "confidence": 0.9996687173843384,
+        "timestamp": "2026-07-31 15:07:26"
+    },
+    {
+        "text": "I hated this movie",
+        "prediction": "NEGATIVE",
+        "confidence": 0.99973064661026,
+        "timestamp": "2026-07-31 15:08:30"
     }
 ]
